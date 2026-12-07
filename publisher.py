@@ -326,43 +326,7 @@ def publish(
 
     attachment = None
     if image_path is not None:
-        if publish_date is not None and edit_post_id is None:
-            # A cancelled job can have reached wall.post before writing its status.
-            scheduled = None
-            for read_token in dict.fromkeys((token, photo_token)):
-                if not read_token:
-                    continue
-                try:
-                    scheduled = api_call("wall.get", read_token, owner_id=-group_id,
-                                         filter="postponed", count=100)
-                    break
-                except RuntimeError:
-                    pass
-            if (not isinstance(scheduled, dict) or not isinstance(scheduled.get("items"), list)
-                    or int(scheduled.get("count", 0)) > len(scheduled["items"])):
-                raise RuntimeError("Could not verify the full VK postponed queue; not retrying blindly")
-            for item in scheduled["items"]:
-                if (item.get("date") == publish_date and item.get("text", "").strip() == message.strip()
-                        and any(a.get("type") == "photo" for a in item.get("attachments", []))):
-                    post_id = int(item["id"])
-                    print(json.dumps({"status": "already_scheduled", "post_id": post_id,
-                                      "publish_date": publish_date, "attachment": "photo",
-                                      "url": f"https://vk.ru/wall-{group_id}_{post_id}", "story": None}))
-                    return
-            if any(item.get("date") == publish_date and item.get("text", "").strip() == message.strip()
-                   for item in scheduled["items"]):
-                raise RuntimeError("The scheduled post already exists without a photo; not duplicating it")
-        # A CDN may return WebP or PNG even when the downloaded file has a .jpg suffix.
-        if image_path.suffix.lower() in (".jpg", ".jpeg") and not image_path.read_bytes().startswith(b"\xff\xd8"):
-            from PIL import Image
-            with Image.open(image_path) as source:
-                source.convert("RGB").save(image_path, format="JPEG", quality=94)
-        try:
-            attachment = upload_wall_photo(photo_token or token, group_id, image_path)
-        except RuntimeError as exc:
-            if "VK API photos.getWallUploadServer error 10:" not in str(exc) or not photo_token or photo_token == token:
-                raise
-            attachment = upload_wall_photo(token, group_id, image_path)
+        attachment = upload_wall_photo(photo_token or token, group_id, image_path)
         params["attachments"] = attachment
     elif source_post is not None:
         attachments = source_wall_photos(source_token or token, source_post)
