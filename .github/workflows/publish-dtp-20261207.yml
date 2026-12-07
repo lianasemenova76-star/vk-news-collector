@@ -37,12 +37,13 @@ jobs:
           attachment = article
           with tempfile.TemporaryDirectory() as temp:
               path = Path(temp, "frame.png")
-              with urlopen(Request(image, headers={"User-Agent": "Mozilla/5.0"}), timeout=12) as result:
-                  path.write_bytes(result.read())
               try:
+                  headers = {"User-Agent": "Mozilla/5.0", "Referer": "https://vk.com/"}
+                  with urlopen(Request(image, headers=headers), timeout=7) as result:
+                      path.write_bytes(result.read())
                   attachment = upload_wall_photo(tokens[0], -owner, path)
-              except RuntimeError as error:
-                  print("Group photo upload:", str(error).split(":")[0])
+              except (RuntimeError, OSError) as error:
+                  print("Photo unavailable via direct upload:", str(error).split(":")[0])
 
           for token in tokens:
               try:
