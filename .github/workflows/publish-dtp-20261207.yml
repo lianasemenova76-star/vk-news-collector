@@ -1,0 +1,66 @@
+name: Publish approved crash report from its scheduled slot
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/publish-dtp-20261207.yml]
+permissions:
+  contents: read
+  statuses: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish only VK post 418657 and check its attachment
+        env:
+          VK_PUBLISH_TOKEN: ${{ secrets.VK_PUBLISH_TOKEN }}
+          VK_USER_TOKEN: ${{ secrets.VK_USER_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          import tempfile
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from publisher import api_call, upload_wall_photo
+
+          owner = -70948047
+          post = 418657
+          message = "ПОСЛЕ ДТП В ТУТАЕВЕ МАШИНУ ОТБРОСИЛО НА ТРОТУАР\n\nДве легковушки столкнулись на перекрёстке. На записи с камеры видно, как после удара одну машину отбросило на тротуар. Люди, которые стояли там, успели отскочить.\n\nО пострадавших не сообщалось.\n\nКадр с камеры наблюдения."
+          article = "https://1yar.tv/article/v-tutaeve-inomarku-otbrosilo-k-peshekhodam-posle-stolknoveniya-na-perekryestke"
+          image = "https://admin.1yar.tv/upload/iblock/11b/2yvozpwn53f0w2umt6hciqu1iyfrq283/Snimok-ekrana-2026_12_05-201752.png"
+          tokens = list(dict.fromkeys(t for t in (os.environ.get("VK_PUBLISH_TOKEN"), os.environ.get("VK_USER_TOKEN")) if t))
+          if not tokens:
+              raise SystemExit("VK credentials unavailable")
+          attachment = article
+          with tempfile.TemporaryDirectory() as temp:
+              path = Path(temp, "frame.png")
+              with urlopen(Request(image, headers={"User-Agent": "Mozilla/5.0"}), timeout=12) as result:
+                  path.write_bytes(result.read())
+              try:
+                  attachment = upload_wall_photo(tokens[0], -owner, path)
+              except RuntimeError as error:
+                  print("Group photo upload:", str(error).split(":")[0])
+
+          for token in tokens:
+              try:
+                  result = api_call("wall.post", token, owner_id=owner, post_id=post, from_group=1, message=message, attachments=attachment)
+              except RuntimeError as error:
+                  print("Publish scheduled post:", str(error).split(":")[0])
+                  continue
+              except (OSError, ValueError):
+                  raise SystemExit("VK did not confirm the response. Publication status is uncertain.")
+              posted_id = result.get("post_id") if isinstance(result, dict) else None
+              if not posted_id:
+                  raise SystemExit("VK did not confirm the published post ID.")
+              url = f"https://vk.ru/wall{owner}_{posted_id}"
+              is_photo = attachment.startswith("photo")
+              status = "photo" if is_photo else "article-card"
+              print(json.dumps({"post_id": posted_id, "url": url, "attachment": status}))
+              subprocess.run(["gh", "api", "--method", "POST", f"repos/{os.environ['GITHUB_REPOSITORY']}/statuses/{os.environ['GITHUB_SHA']}", "-f", "state=success", "-f", f"context=vk-dtp/{status}", "-f", f"target_url={url}"], check=True, stdout=subprocess.DEVNULL)
+              break
+          else:
+              raise SystemExit("VK rejected publishing the scheduled post on both available credentials.")
+          PY
