@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T10:08:53.585713+00:00",
-  "period_start": "2027-01-01T10:08:53.585713+00:00",
-  "period_end": "2027-01-02T10:08:53.585713+00:00",
+  "generated_at": "2027-01-02T10:12:31.432034+00:00",
+  "period_start": "2027-01-01T10:12:31.432034+00:00",
+  "period_end": "2027-01-02T10:12:31.432034+00:00",
   "source_count": 20,
   "post_count": 95,
   "errors": [],
@@ -15,7 +15,7 @@
       "url": "https://vk.ru/wall-138682048_122974",
       "is_pinned": false,
       "metrics": {
-        "views": 44,
+        "views": 56,
         "likes": 2,
         "reposts": 0,
         "comments": 0
@@ -37,7 +37,7 @@
       "url": "https://vk.ru/wall-195801765_65055",
       "is_pinned": false,
       "metrics": {
-        "views": 47,
+        "views": 51,
         "likes": 0,
         "reposts": 0,
         "comments": 0
@@ -63,7 +63,7 @@
       "url": "https://vk.ru/wall-134631646_14327",
       "is_pinned": false,
       "metrics": {
-        "views": 40,
+        "views": 41,
         "likes": 0,
         "reposts": 0,
         "comments": 0
@@ -85,7 +85,7 @@
       "url": "https://vk.ru/wall689542040_182629",
       "is_pinned": false,
       "metrics": {
-        "views": 201,
+        "views": 221,
         "likes": 0,
         "reposts": 0,
         "comments": 1
@@ -129,7 +129,7 @@
       "url": "https://vk.ru/wall-38242868_1946939",
       "is_pinned": false,
       "metrics": {
-        "views": 633,
+        "views": 677,
         "likes": 1,
         "reposts": 1,
         "comments": 0
@@ -137,7 +137,7 @@
       "attachments": [
         {
           "type": "photo",
-          "url": "https://sun9-39.userapi.com/s/v1/ig2/k0o-BasgcSnBSp5-c9h36qWeJsX0BRRSdOkI4dxwJ0vQOrD-OfOlu8cBABFBvA8kw4xy4r6thr92s1WVP4cL7tDA_2rfEQ.jpg?quality=95&crop=0,0,726,1069&as=32x47,48x71,72x106,108x159,160x236,240x353,360x530,480x707,540x795,640x942,720x1060,726x1069&from=bu&cs=726x0"
+          "url": "https://sun9-39.userapi.com/s/v1/ig2/V2MoMBrzvDK56aTVyhZa26J8GOLwywYtQoYFIr6wzzPU9_W4Vs7A0VjuM8_vOH_XCIeRMiqjkUa53curc8t26pDuGqOLzg.jpg?quality=95&as=32x47,48x71,72x106,108x159,160x236,240x353,360x530,480x707,540x795,640x942,720x1060,726x1069&from=bu&cs=726x0"
         }
       ],
       "repost": null
@@ -151,10 +151,10 @@
       "url": "https://vk.ru/wall-194763496_1078145",
       "is_pinned": false,
       "metrics": {
-        "views": 628,
+        "views": 647,
         "likes": 2,
         "reposts": 0,
-        "comments": 1
+        "comments": 2
       },
       "attachments": [
         {
@@ -195,7 +195,7 @@
       "url": "https://vk.ru/wall-169508339_52850",
       "is_pinned": false,
       "metrics": {
-        "views": 103,
+        "views": 106,
         "likes": 0,
         "reposts": 0,
         "comments": 0
@@ -217,7 +217,7 @@
       "url": "https://vk.ru/wall-161095827_24155",
       "is_pinned": false,
       "metrics": {
-        "views": 144,
+        "views": 150,
         "likes": 1,
         "reposts": 0,
         "comments": 0
@@ -239,7 +239,7 @@
       "url": "https://vk.ru/wall-138682048_122971",
       "is_pinned": false,
       "metrics": {
-        "views": 177,
+        "views": 183,
         "likes": 2,
         "reposts": 1,
         "comments": 0
@@ -261,7 +261,7 @@
       "url": "https://vk.ru/wall-194763496_1078137",
       "is_pinned": false,
       "metrics": {
-        "views": 2666,
+        "views": 2722,
         "likes": 15,
         "reposts": 7,
         "comments": 0
@@ -283,9 +283,9 @@
       "url": "https://vk.ru/wall-38242868_1946922",
       "is_pinned": false,
       "metrics": {
-        "views": 1882,
+        "views": 1927,
         "likes": 3,
-        "reposts": 0,
+        "reposts": 1,
         "comments": 1
       },
       "attachments": [
@@ -305,8 +305,8 @@
       "url": "https://vk.ru/wall-38242868_1946915",
       "is_pinned": false,
       "metrics": {
-        "views": 3093,
-        "likes": 16,
+        "views": 3203,
+        "likes": 17,
         "reposts": 3,
         "comments": 0
       },
@@ -322,7 +322,7 @@
       "url": "https://vk.ru/wall-48950797_55071",
       "is_pinned": false,
       "metrics": {
-        "views": 276,
+        "views": 278,
         "likes": 1,
         "reposts": 0,
         "comments": 0
@@ -344,7 +344,7 @@
       "url": "https://vk.ru/wall-48950797_55070",
       "is_pinned": false,
       "metrics": {
-        "views": 244,
+        "views": 245,
         "likes": 0,
         "reposts": 0,
         "comments": 0
@@ -367,7 +367,7 @@
       "url": "https://vk.ru/wall-138682048_122968",
       "is_pinned": false,
       "metrics": {
-        "views": 901,
+        "views": 930,
         "likes": 11,
         "reposts": 1,
         "comments": 2
@@ -389,7 +389,7 @@
       "url": "https://vk.ru/wall689542040_182622",
       "is_pinned": false,
       "metrics": {
-        "views": 743,
+        "views": 746,
         "likes": 5,
         "reposts": 0,
         "comments": 5
@@ -427,7 +427,7 @@
       "url": "https://vk.ru/wall-195801765_65054",
       "is_pinned": false,
       "metrics": {
-        "views": 294,
+        "views": 296,
         "likes": 0,
         "reposts": 0,
         "comments": 1
@@ -453,7 +453,7 @@
       "url": "https://vk.ru/wall-138682048_122966",
       "is_pinned": false,
       "metrics": {
-        "views": 657,
+        "views": 665,
         "likes": 2,
         "reposts": 0,
         "comments": 0
@@ -475,7 +475,7 @@
       "url": "https://vk.ru/wall-194763496_1078115",
       "is_pinned": false,
       "metrics": {
-        "views": 3225,
+        "views": 3259,
         "likes": 13,
         "reposts": 2,
         "comments": 1
@@ -543,7 +543,7 @@
       "url": "https://vk.ru/wall-226153295_13560",
       "is_pinned": false,
       "metrics": {
-        "views": 73,
+        "views": 75,
         "likes": 1,
         "reposts": 0,
         "comments": 0
@@ -587,8 +587,8 @@
       "url": "https://vk.ru/wall-38242868_1946902",
       "is_pinned": false,
       "metrics": {
-        "views": 4622,
-        "likes": 11,
+        "views": 4685,
+        "likes": 13,
         "reposts": 22,
         "comments": 0
       },
@@ -609,7 +609,7 @@
       "url": "https://vk.ru/wall-226153295_13559",
       "is_pinned": false,
       "metrics": {
-        "views": 108,
+        "views": 109,
         "likes": 0,
         "reposts": 0,
         "comments": 0
@@ -717,8 +717,8 @@
       "url": "https://vk.ru/wall-38242868_1946900",
       "is_pinned": false,
       "metrics": {
-        "views": 2615,
-        "likes": 0,
+        "views": 2651,
+        "likes": 1,
         "reposts": 0,
         "comments": 0
       },
@@ -739,7 +739,7 @@
       "url": "https://vk.ru/wall-77822465_359402",
       "is_pinned": false,
       "metrics": {
-        "views": 1139,
+        "views": 1145,
         "likes": 6,
         "reposts": 0,
         "comments": 1
@@ -761,7 +761,7 @@
       "url": "https://vk.ru/wall-194763496_1078101",
       "is_pinned": false,
       "metrics": {
-        "views": 2794,
+        "views": 2822,
         "likes": 12,
         "reposts": 3,
         "comments": 0
@@ -813,7 +813,7 @@
       "url": "https://vk.ru/wall-77822465_359401",
       "is_pinned": false,
       "metrics": {
-        "views": 828,
+        "views": 834,
         "likes": 2,
         "reposts": 2,
         "comments": 0
@@ -839,8 +839,8 @@
       "url": "https://vk.ru/wall-38242868_1946895",
       "is_pinned": false,
       "metrics": {
-        "views": 7849,
-        "likes": 84,
+        "views": 7954,
+        "likes": 85,
         "reposts": 4,
         "comments": 0
       },
@@ -893,7 +893,7 @@
       "url": "https://vk.ru/wall-38242868_1946894",
       "is_pinned": false,
       "metrics": {
-        "views": 3671,
+        "views": 3707,
         "likes": 15,
         "reposts": 5,
         "comments": 2
@@ -915,7 +915,7 @@
       "url": "https://vk.ru/wall-194763496_1078093",
       "is_pinned": false,
       "metrics": {
-        "views": 1740,
+        "views": 1760,
         "likes": 23,
         "reposts": 0,
         "comments": 0
@@ -1159,7 +1159,7 @@
       "url": "https://vk.ru/wall-150908127_58906",
       "is_pinned": false,
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "reposts": 0,
         "comments": 0
@@ -1181,7 +1181,7 @@
       "url": "https://vk.ru/wall-114491512_151139",
       "is_pinned": false,
       "metrics": {
-        "views": 569,
+        "views": 579,
         "likes": 6,
         "reposts": 0,
         "comments": 0
@@ -1203,7 +1203,7 @@
       "url": "https://vk.ru/wall-194763496_1078049",
       "is_pinned": false,
       "metrics": {
-        "views": 17713,
+        "views": 17835,
         "likes": 70,
         "reposts": 89,
         "comments": 23
@@ -1220,7 +1220,7 @@
       "url": "https://vk.ru/wall-38242868_1946868",
       "is_pinned": false,
       "metrics": {
-        "views": 4519,
+        "views": 4543,
         "likes": 6,
         "reposts": 0,
         "comments": 0
@@ -1242,7 +1242,7 @@
       "url": "https://vk.ru/wall-38242868_1946866",
       "is_pinned": false,
       "metrics": {
-        "views": 6182,
+        "views": 6230,
         "likes": 22,
         "reposts": 1,
         "comments": 0
@@ -1259,7 +1259,7 @@
       "url": "https://vk.ru/wall-195801765_65051",
       "is_pinned": false,
       "metrics": {
-        "views": 884,
+        "views": 889,
         "likes": 5,
         "reposts": 2,
         "comments": 0
@@ -1283,7 +1283,7 @@
       "url": "https://vk.ru/wall-38242868_1946859",
       "is_pinned": false,
       "metrics": {
-        "views": 4211,
+        "views": 4235,
         "likes": 1,
         "reposts": 0,
         "comments": 0
@@ -1305,7 +1305,7 @@
       "url": "https://vk.ru/wall-194763496_1078034",
       "is_pinned": false,
       "metrics": {
-        "views": 4357,
+        "views": 4379,
         "likes": 9,
         "reposts": 10,
         "comments": 12
@@ -1327,7 +1327,7 @@
       "url": "https://vk.ru/wall-38242868_1946847",
       "is_pinned": false,
       "metrics": {
-        "views": 7909,
+        "views": 7939,
         "likes": 74,
         "reposts": 1,
         "comments": 4
@@ -1349,7 +1349,7 @@
       "url": "https://vk.ru/wall-194763496_1078016",
       "is_pinned": false,
       "metrics": {
-        "views": 15749,
+        "views": 15819,
         "likes": 110,
         "reposts": 31,
         "comments": 21
@@ -1371,7 +1371,7 @@
       "url": "https://vk.ru/wall-195801765_65049",
       "is_pinned": false,
       "metrics": {
-        "views": 751,
+        "views": 752,
         "likes": 3,
         "reposts": 0,
         "comments": 3
@@ -1395,7 +1395,7 @@
       "url": "https://vk.ru/wall-161095827_24153",
       "is_pinned": false,
       "metrics": {
-        "views": 811,
+        "views": 815,
         "likes": 7,
         "reposts": 1,
         "comments": 1
@@ -1417,7 +1417,7 @@
       "url": "https://vk.ru/wall-38242868_1946825",
       "is_pinned": false,
       "metrics": {
-        "views": 6875,
+        "views": 6906,
         "likes": 49,
         "reposts": 2,
         "comments": 1
@@ -1491,7 +1491,7 @@
       "url": "https://vk.ru/wall-194763496_1077981",
       "is_pinned": false,
       "metrics": {
-        "views": 10124,
+        "views": 10175,
         "likes": 101,
         "reposts": 8,
         "comments": 5
@@ -1521,7 +1521,7 @@
       "url": "https://vk.ru/wall-38242868_1946804",
       "is_pinned": false,
       "metrics": {
-        "views": 10099,
+        "views": 10156,
         "likes": 31,
         "reposts": 41,
         "comments": 2
@@ -1543,7 +1543,7 @@
       "url": "https://vk.ru/wall-77822465_359393",
       "is_pinned": false,
       "metrics": {
-        "views": 3830,
+        "views": 3852,
         "likes": 30,
         "reposts": 5,
         "comments": 5
@@ -1565,7 +1565,7 @@
       "url": "https://vk.ru/wall-114491512_151135",
       "is_pinned": false,
       "metrics": {
-        "views": 1213,
+        "views": 1223,
         "likes": 5,
         "reposts": 0,
         "comments": 0
@@ -1609,7 +1609,7 @@
       "url": "https://vk.ru/wall-169508339_52845",
       "is_pinned": false,
       "metrics": {
-        "views": 653,
+        "views": 655,
         "likes": 6,
         "reposts": 1,
         "comments": 0
@@ -1631,7 +1631,7 @@
       "url": "https://vk.ru/wall-38242868_1946781",
       "is_pinned": false,
       "metrics": {
-        "views": 16513,
+        "views": 16557,
         "likes": 103,
         "reposts": 2,
         "comments": 35
@@ -1675,7 +1675,7 @@
       "url": "https://vk.ru/wall-38242868_1946760",
       "is_pinned": false,
       "metrics": {
-        "views": 7295,
+        "views": 7325,
         "likes": 0,
         "reposts": 0,
         "comments": 1
@@ -1692,7 +1692,7 @@
       "url": "https://vk.ru/wall-195801765_65048",
       "is_pinned": false,
       "metrics": {
-        "views": 764,
+        "views": 766,
         "likes": 2,
         "reposts": 0,
         "comments": 0
@@ -1714,7 +1714,7 @@
       "url": "https://vk.ru/wall-114491512_151133",
       "is_pinned": false,
       "metrics": {
-        "views": 1935,
+        "views": 1952,
         "likes": 12,
         "reposts": 0,
         "comments": 0
@@ -1753,7 +1753,7 @@
       "url": "https://vk.ru/wall-194763496_1077954",
       "is_pinned": false,
       "metrics": {
-        "views": 5445,
+        "views": 5454,
         "likes": 16,
         "reposts": 6,
         "comments": 4
@@ -1809,7 +1809,7 @@
       "url": "https://vk.ru/wall-38242868_1946745",
       "is_pinned": false,
       "metrics": {
-        "views": 7922,
+        "views": 7941,
         "likes": 4,
         "reposts": 0,
         "comments": 5
@@ -1826,7 +1826,7 @@
       "url": "https://vk.ru/wall-38242868_1946740",
       "is_pinned": false,
       "metrics": {
-        "views": 33065,
+        "views": 33134,
         "likes": 266,
         "reposts": 100,
         "comments": 60
@@ -1870,7 +1870,7 @@
       "url": "https://vk.ru/wall-38242868_1946736",
       "is_pinned": false,
       "metrics": {
-        "views": 10220,
+        "views": 10232,
         "likes": 40,
         "reposts": 1,
         "comments": 0
@@ -1887,7 +1887,7 @@
       "url": "https://vk.ru/wall-38242868_1946734",
       "is_pinned": false,
       "metrics": {
-        "views": 5558,
+        "views": 5566,
         "likes": 10,
         "reposts": 0,
         "comments": 0
@@ -1909,7 +1909,7 @@
       "url": "https://vk.ru/wall689542040_182614",
       "is_pinned": false,
       "metrics": {
-        "views": 1402,
+        "views": 1403,
         "likes": 10,
         "reposts": 2,
         "comments": 1
@@ -1973,7 +1973,7 @@
       "url": "https://vk.ru/wall-194763496_1077928",
       "is_pinned": false,
       "metrics": {
-        "views": 20974,
+        "views": 21023,
         "likes": 41,
         "reposts": 18,
         "comments": 11
@@ -1990,7 +1990,7 @@
       "url": "https://vk.ru/wall-195801765_65047",
       "is_pinned": false,
       "metrics": {
-        "views": 1860,
+        "views": 1865,
         "likes": 12,
         "reposts": 3,
         "comments": 0
@@ -2016,7 +2016,7 @@
       "url": "https://vk.ru/wall-38242868_1946723",
       "is_pinned": false,
       "metrics": {
-        "views": 11709,
+        "views": 11725,
         "likes": 25,
         "reposts": 4,
         "comments": 2
@@ -2060,7 +2060,7 @@
       "url": "https://vk.ru/wall-38242868_1946709",
       "is_pinned": false,
       "metrics": {
-        "views": 7164,
+        "views": 7173,
         "likes": 2,
         "reposts": 0,
         "comments": 1
@@ -2077,7 +2077,7 @@
       "url": "https://vk.ru/wall-38242868_1946708",
       "is_pinned": false,
       "metrics": {
-        "views": 6031,
+        "views": 6038,
         "likes": 2,
         "reposts": 0,
         "comments": 0
@@ -2116,7 +2116,7 @@
       "url": "https://vk.ru/wall-127341155_7714",
       "is_pinned": false,
       "metrics": {
-        "views": 2529,
+        "views": 2535,
         "likes": 41,
         "reposts": 4,
         "comments": 0
@@ -2158,7 +2158,7 @@
       "url": "https://vk.ru/wall-194763496_1077917",
       "is_pinned": false,
       "metrics": {
-        "views": 2615,
+        "views": 2616,
         "likes": 9,
         "reposts": 3,
         "comments": 0
@@ -2180,7 +2180,7 @@
       "url": "https://vk.ru/wall-38242868_1946698",
       "is_pinned": false,
       "metrics": {
-        "views": 7829,
+        "views": 7835,
         "likes": 9,
         "reposts": 4,
         "comments": 2
@@ -2244,7 +2244,7 @@
       "url": "https://vk.ru/wall-38242868_1946676",
       "is_pinned": false,
       "metrics": {
-        "views": 14227,
+        "views": 14252,
         "likes": 18,
         "reposts": 6,
         "comments": 7
@@ -2270,7 +2270,7 @@
       "url": "https://vk.ru/wall-138682048_122959",
       "is_pinned": false,
       "metrics": {
-        "views": 1521,
+        "views": 1525,
         "likes": 13,
         "reposts": 1,
         "comments": 0
@@ -2292,7 +2292,7 @@
       "url": "https://vk.ru/wall-194763496_1077883",
       "is_pinned": false,
       "metrics": {
-        "views": 22132,
+        "views": 22168,
         "likes": 140,
         "reposts": 10,
         "comments": 48
